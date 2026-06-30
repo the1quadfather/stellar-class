@@ -186,3 +186,9 @@ models/
 .venv/
 __pycache__/
 *.pyc
+
+# CatBoost training run artifacts
+notebooks/catboost_info/
+
+# Generated submission files
+data/submission_*.csv
